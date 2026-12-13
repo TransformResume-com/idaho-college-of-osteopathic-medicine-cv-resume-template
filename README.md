@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/idaho-college-of-osteopathic-medicine-cv-resume-template?ref=github)
 
-![Idaho College of Osteopathic Medicine CV Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a261ca-9357-760e-8e2b-39e4e14b28cb/1797061249452.webp)
+![Idaho College of Osteopathic Medicine CV Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a261ca-9357-760e-8e2b-39e4e14b28cb/1797154288220.webp)
 
 [Download the sample PDF](idaho-college-of-osteopathic-medicine-cv-resume-template.pdf)
 
