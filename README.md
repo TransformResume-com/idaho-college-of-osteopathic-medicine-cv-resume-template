@@ -10,6 +10,14 @@
 
 A simple two-page CV for osteopathic medical students. Lists education, honors, research, publications, presentations, leadership, volunteering, teaching, work and interests in plain sections. Good for residency and research applications.
 
+## Who this is for
+
+Students and graduates of Idaho College of Osteopathic Medicine (ICOM) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+Idaho College of Osteopathic Medicine resume template, Idaho College of Osteopathic Medicine resume, Idaho College of Osteopathic Medicine CV, ICOM resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
